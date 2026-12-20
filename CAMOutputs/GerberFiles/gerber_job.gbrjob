@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2025-01-20T11:06:15Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.6.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "RFIDFINAL_FINAL-N"
+        },
+        "Owner": "Sayuri Jayakody <sayurijama10000@gmail.com>",
+        "Size": {
+            "X": 47.16,
+            "Y": 40
+        }
+    }
+}
